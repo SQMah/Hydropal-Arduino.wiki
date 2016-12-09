@@ -29,5 +29,6 @@ Download the repository as a zip here: https://github.com/Hydropal/Hydropal-Ardu
 
 # Circuitry
 To reduce power usage, follow the procedure to disallow the LED from receiving current and to remove the voltage regulator here: http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/
+
 **WIP:**
 Power to Arduino must go to GND and VCC (ACC), not on the programming horizontal at the back.
