@@ -9,6 +9,7 @@ The main steps to set up the Arduino related parts are as of below:
 
 ## Setting up the HM-10 Bluetooth Module
 Download the repository as a zip here: https://github.com/Hydropal/Hydropal-Arduino/archive/master.zip
+
 1. Solder the HM-10 module to the Arduino Pro Mini according to the circuitry diagram below
 2. Using the FTDI adapter connect the computer to the Arduino Pro Mini
 3. Use the file at Bluetooth module setup > _9600_baud > _9600_baud.ino and upload the file to the Arduino and make sure the correct port and Arduino model is selected. Open the serial monitor (top right) make sure baud rate is 9600 and the NL & CR option is selected
