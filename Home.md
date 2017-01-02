@@ -27,13 +27,13 @@ Download the repository as a zip here: https://github.com/Hydropal/Hydropal-Ardu
 4. ???
 5. Profit
 
-# Circuitry
+# Setting up the hardware
 To reduce power usage, follow the procedure to disallow the LED from receiving current and to remove the voltage regulator here: http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/
 
 **WIP:**
 Power to Arduino must go to GND and VCC (ACC), not on the programming horizontal at the back.
 
-To wire a Hydropal Unit together, follow the wire diagram as shown below to see what connects to which, or look at the alternate wire diagram to see a more accurate physical interpretation of the final product.
+To wire 1 Hydropal unit together, follow the wire diagram as shown below to see what connects to which, or look at the alternate wire diagram to see a more accurate physical interpretation of the final product.
 [Click here for Wire Diagram](https://drive.google.com/drive/u/0/folders/0B0m0YTObzB8XMEpBOU5ENGlxZnc)  
 
 ### Suggested Steps to Soldering:
