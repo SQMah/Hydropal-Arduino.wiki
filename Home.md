@@ -30,25 +30,26 @@ Download the repository as a zip here: https://github.com/Hydropal/Hydropal-Ardu
 # Setting up the hardware
 To reduce power usage, follow the procedure to disallow the LED from receiving current and to remove the voltage regulator here: http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/
 
-**WIP:**
+## Wiring
 Power to Arduino must go to GND and VCC (ACC), not on the programming horizontal at the back.
+<img src="https://raw.githubusercontent.com/Hydropal/Hydropal-Arduino/master/img/Diagram.jpg" width="100%"></img>
 
-To wire 1 Hydropal unit together, follow the wire diagram as shown below to see what connects to which, or look at the alternate wire diagram to see a more accurate physical interpretation of the final product.
-[Click here for Wire Diagram](https://drive.google.com/drive/u/0/folders/0B0m0YTObzB8XMEpBOU5ENGlxZnc)  
+To wire the Hydropal together, follow the wire diagram as shown below to see what connects to which, or look at the alternate wire diagram to see a more accurate physical interpretation of the final product.
 
 ### Suggested Steps to Soldering:
-1. Solder wires for RXD and TXD on bluetooth chip to terminal 9 and 8 on the Arduino respectively and accordingly.
+1. Solder wires for RXD and TXD on bluetooth chip to digital pin 9 and 8 on the Arduino respectively and accordingly.
 2. Solder yellow flow rate sensor wire to terminal 2 on the Arduino Chip.
-3. Solder individual wires to GND and VNC/ACC on the bluetooth chip and Arduino Chip (Do not connect them to anything yet).
-4. Solder individual wires to R1 and R3 on the usb plug.
-5. Solder all positive wires together (Should be red).
-6. Solder all negative wires together (Should be black).
-7. After going through installing, as shown above, solder battery to usb plug.
+3. Solder individual wires to GND and VNC/ACC on the bluetooth chip and Arduino board (do not connect them to anything yet).
+4. Solder individual wires to R1 and R3 on the USB/battery charger board.
+5. Solder all positive wires together (should be red).
+6. Solder all negative wires together (should be black).
+7. After going through installing, as shown above, solder battery to USB/battery charger board.
 
 ### General Notes on Wiring:
-Install software first, then solder battery, as the battery does not activate until u charge it for the first time.
-Different shades of the colour are used to visually distinguish between individual wires, there are no grey wires.
-At the most efficient rate, there only needs to be 17 solders total, and 8 fresh wires (excluding ones which come with the piece, e.g. battery)
-Wire colour doesn't matter most of the time, but should be kept accordingly for easier QC, and avoids confusion especially when distinguishing between negative and positive terminals.
-On the Arduino Chip, VCC as shown on the diagram is written as ACC.
-Solders are conductive, do not allow it to bridge across metal rings, this can cause failures.
+- Make sure to put some solder on the wires first to prevent them from fraying
+- Install software first, then solder battery, as the battery does not activate until u charge it for the first time.
+- Different shades of the colour are used to visually distinguish between individual wires, there are no grey wires.
+- At the most efficient rate, there only needs to be 17 solders total, and 8 fresh wires (excluding ones which come with the piece, e.g. battery)
+- Wire colour doesn't matter most of the time, but should be kept accordingly for easier QC, and avoids confusion especially when distinguishing between negative and positive terminals.
+- On the Arduino board, VCC as shown on the diagram is written as ACC.
+- Solders are conductive, do not allow it to bridge across metal rings, this can cause failures.
