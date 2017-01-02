@@ -34,6 +34,7 @@ To reduce power usage, follow the procedure to disallow the LED from receiving c
 Power to Arduino must go to GND and VCC (ACC), not on the programming horizontal at the back.
 
 To wire a Hydropal Unit together, follow the wire diagram as shown below to see what connects to which, or look at the alternate wire diagram to see a more accurate physical interpretation of the final product.
+[Click here for Wire Diagram](https://drive.google.com/drive/u/0/folders/0B0m0YTObzB8XMEpBOU5ENGlxZnc)  
 
 ### Suggested Steps to Soldering:
 1. Solder wires for RXD and TXD on bluetooth chip to terminal 9 and 8 on the Arduino respectively and accordingly.
